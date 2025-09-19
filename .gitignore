@@ -1,0 +1,18 @@
+# Python / FastAPI
+.venv/
+__pycache__/
+*.py[cod]
+*.log
+
+# Entornos/variables
+.env
+.env.*
+
+# Alembic caché
+alembic/__pycache__/
+
+# VS Code
+.vscode/
+
+# Node (si lo usas)
+node_modules/
